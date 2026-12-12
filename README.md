@@ -16,7 +16,7 @@ The `claude-code-config` feature is published as a tarball on the latest GitHub 
 
 ```jsonc
 {
-  "name": "bet-poc",
+  "name": "$FOO",
   "image": "mcr.microsoft.com/devcontainers/python:3.12",
   "features": {
       "ghcr.io/devcontainers/features/node:1": {},
@@ -32,3 +32,5 @@ The `claude-code-config` feature is published as a tarball on the latest GitHub 
 
 # TODO
 - enable CC otel, install and start an otel collection server
+- DinD?
+- https://code.claude.com/docs/en/channels - MCP Linear plugin, story builder agent using developer skill and a new MR/PR skill
