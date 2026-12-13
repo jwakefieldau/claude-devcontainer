@@ -1,9 +1,14 @@
 {
     "id": "claude-code-config",
-    "version": "0.0.1",
+    "version": "0.0.2",
     "name": "Claude Code config",
     "installsAfter": [
         "ghcr.io/devcontainers/features/node:1",
         "ghcr.io/anthropics/devcontainer-features/claude-code:1.0"
-    ]
+    ],
+    "capAdd": [
+        "NET_ADMIN",
+        "NET_RAW"
+    ],
+    "postStartCommand": "sudo /usr/local/bin/init-firewall.sh && sudo /usr/local/bin/firewall-extra.sh"
 }

@@ -8,11 +8,6 @@
       "version": "0.0.1"
     }
   },
-  // we need these capabilities to manipulate netfilter via iptables
-  "runArgs": [
-    "--cap-add=NET_ADMIN",
-    "--cap-add=NET_RAW"
-  ],
-  "postAttachCommand": "claude",
-  "postStartCommand": "sudo /usr/local/bin/init-firewall.sh && sudo /usr/local/bin/firewall-extra.sh"
+  // NET_ADMIN/NET_RAW and the firewall postStartCommand come from the claude-code-config feature
+  "postAttachCommand": "claude"
 }
